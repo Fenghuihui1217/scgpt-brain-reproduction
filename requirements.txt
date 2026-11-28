@@ -1,0 +1,16 @@
+# Core (CPU steps)
+anndata
+numpy
+scipy
+scikit-learn
+joblib
+matplotlib
+scanpy==1.11.5
+scikit-misc
+pandas==2.2.3
+
+# GPU steps (Google Colab, T4)
+# scGPT 0.2.5, pinned commit used in the paper:
+# git+https://github.com/bowang-lab/scGPT.git@cebd6fae655b9c585a4807daa3ac31bb764f06b4
+# RAPIDS cuML (preinstalled on Colab GPU runtimes, otherwise):
+# --extra-index-url=https://pypi.nvidia.com cuml-cu13

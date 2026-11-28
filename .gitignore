@@ -1,0 +1,14 @@
+# data and large intermediates
+*.h5ad
+*.npz
+*.npy
+*.pt
+scgpt_t4_batches/
+scGPT-human/
+downsampling/
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,457 @@
+idx,donor,y,depth
+14975,HC_3,endothelial cell,5108.0
+16297,HC_3,perivascular cell,2241.0
+16324,HC_3,pericyte,5255.0
+16649,HC_3,endothelial cell,6838.0
+17048,HC_3,pericyte,4370.0
+17515,HC_3,perivascular cell,630.0
+17709,HC_3,endothelial cell,2806.0
+18153,HC_3,pericyte,4749.0
+18339,HC_3,endothelial cell,3811.0
+18591,HC_3,perivascular cell,6393.0
+19129,HC_3,endothelial cell,3493.0
+19729,HC_3,endothelial cell,1663.0
+19902,HC_3,endothelial cell,1817.0
+19941,HC_3,endothelial cell,4877.0
+19990,HC_3,pericyte,4193.0
+20241,HC_3,pericyte,3767.0
+20502,HC_2,pericyte,2737.0
+20798,HC_2,perivascular cell,3066.0
+21823,HC_2,perivascular cell,3458.0
+21828,HC_2,endothelial cell,3227.0
+23722,HC_2,pericyte,2308.0
+24286,HC_2,perivascular cell,5732.0
+24392,HC_2,perivascular cell,1815.0
+25000,HC_2,perivascular cell,5284.0
+25523,HC_2,pericyte,2678.0
+25684,HC_2,perivascular cell,4972.0
+26286,HC_2,perivascular cell,4976.0
+27216,HC_2,perivascular cell,3795.0
+27425,HC_2,perivascular cell,6618.0
+27894,HC_2,pericyte,5890.0
+28471,HC_2,perivascular cell,3064.0
+28628,HC_2,endothelial cell,4057.0
+29454,HC_2,endothelial cell,3346.0
+29862,HC_2,endothelial cell,10043.0
+30362,HC_2,perivascular cell,2872.0
+30910,HC_2,pericyte,2858.0
+31115,HC_2,pericyte,2038.0
+31242,HC_2,endothelial cell,5927.0
+32205,HC_2,perivascular cell,4793.0
+32231,HC_2,pericyte,2961.0
+32723,HC_2,perivascular cell,3445.0
+32943,HC_2,endothelial cell,3585.0
+33624,HC_2,pericyte,2419.0
+34709,HC_2,perivascular cell,2559.0
+34800,HC_2,perivascular cell,1362.0
+35840,HC_2,perivascular cell,2538.0
+35860,HC_2,endothelial cell,3529.0
+37360,HC_8,perivascular cell,517.0
+37869,HC_8,endothelial cell,11455.0
+39731,HC_8,endothelial cell,5160.0
+41522,HC_8,endothelial cell,4403.0
+42179,HC_2,endothelial cell,1467.0
+42293,HC_2,pericyte,5229.0
+43876,HC_2,perivascular cell,3011.0
+44076,HC_2,endothelial cell,2486.0
+44753,HC_2,pericyte,1751.0
+45101,HC_2,endothelial cell,2195.0
+45200,HC_2,endothelial cell,7146.0
+45299,HC_2,perivascular cell,1838.0
+46461,HC_2,endothelial cell,6728.0
+46565,HC_2,endothelial cell,2279.0
+46672,HC_2,perivascular cell,1655.0
+47527,HC_2,endothelial cell,1709.0
+48635,HC_2,endothelial cell,1847.0
+49552,HC_2,endothelial cell,3779.0
+49789,HC_2,pericyte,3757.0
+50270,HC_2,endothelial cell,2396.0
+50277,HC_2,endothelial cell,2912.0
+50751,HC_2,endothelial cell,3131.0
+51328,HC_2,perivascular cell,1872.0
+51461,HC_2,endothelial cell,3158.0
+51617,HC_2,endothelial cell,5810.0
+51659,HC_2,perivascular cell,1528.0
+51667,HC_2,pericyte,3930.0
+51959,HC_2,endothelial cell,2048.0
+53665,HC_2,pericyte,1343.0
+54154,HC_2,endothelial cell,2509.0
+54198,HC_2,pericyte,3543.0
+55120,HC_2,pericyte,2282.0
+57084,HC_2,endothelial cell,5000.0
+57528,HC_2,endothelial cell,2640.0
+57794,HC_2,endothelial cell,2147.0
+58377,HC_2,endothelial cell,1080.0
+58952,HC_2,pericyte,3333.0
+59197,HC_2,endothelial cell,1299.0
+59240,HC_2,perivascular cell,3077.0
+60233,HC_2,pericyte,2933.0
+61138,HC_2,pericyte,5873.0
+62781,HC_2,endothelial cell,6500.0
+63547,HC_2,endothelial cell,1492.0
+63814,HC_2,endothelial cell,4907.0
+1185,ALS_2,perivascular cell,1071.0
+2076,ALS_2,perivascular cell,1331.0
+2151,ALS_2,endothelial cell,3245.0
+4068,ALS_2,perivascular cell,1768.0
+4250,ALS_2,endothelial cell,16838.0
+4963,ALS_2,endothelial cell,3175.0
+5224,ALS_2,endothelial cell,1709.0
+7248,ALS_2,endothelial cell,3297.0
+7544,ALS_2,perivascular cell,733.0
+7822,ALS_2,pericyte,2250.0
+8542,ALS_2,perivascular cell,3457.0
+8766,ALS_2,perivascular cell,3741.0
+11428,ALS_2,endothelial cell,2114.0
+234,ALS_1,perivascular cell,3547.0
+1735,ALS_1,perivascular cell,943.0
+1753,ALS_1,pericyte,2472.0
+2022,ALS_1,perivascular cell,1970.0
+6245,ALS_1,endothelial cell,6316.0
+6538,ALS_1,endothelial cell,2987.0
+6764,ALS_1,perivascular cell,2731.0
+6892,ALS_1,endothelial cell,3106.0
+7280,ALS_1,perivascular cell,1473.0
+7602,HC_4,endothelial cell,1528.0
+10642,HC_4,pericyte,2713.0
+10827,ALS_1,perivascular cell,2082.0
+12995,ALS_1,endothelial cell,5706.0
+13416,HC_4,endothelial cell,2339.0
+14626,ALS_1,perivascular cell,2039.0
+42927,HC_1,endothelial cell,2203.0
+43141,HC_1,endothelial cell,2593.0
+43166,HC_1,perivascular cell,3094.0
+43221,HC_1,perivascular cell,2796.0
+43312,HC_1,endothelial cell,2457.0
+43409,HC_1,endothelial cell,1168.0
+43642,HC_1,pericyte,1959.0
+44532,HC_1,endothelial cell,1515.0
+45156,HC_1,endothelial cell,1293.0
+45254,HC_1,pericyte,1754.0
+45305,HC_1,perivascular cell,3688.0
+45938,HC_1,endothelial cell,3711.0
+46457,HC_1,endothelial cell,2546.0
+46881,HC_1,pericyte,2959.0
+47118,HC_1,pericyte,2345.0
+47166,HC_1,endothelial cell,2294.0
+47224,HC_1,pericyte,1922.0
+47245,HC_1,pericyte,1918.0
+47291,HC_1,pericyte,1525.0
+47598,HC_1,endothelial cell,3747.0
+47663,HC_1,perivascular cell,3796.0
+47747,HC_1,endothelial cell,1976.0
+48033,HC_1,endothelial cell,2047.0
+48038,HC_1,pericyte,6762.0
+48219,HC_1,pericyte,5688.0
+48476,HC_1,endothelial cell,1495.0
+48497,HC_1,perivascular cell,2178.0
+48833,HC_1,perivascular cell,2415.0
+48852,HC_1,pericyte,1767.0
+49117,HC_1,endothelial cell,883.0
+49139,HC_1,pericyte,2594.0
+49252,HC_1,endothelial cell,1677.0
+49654,HC_1,endothelial cell,1793.0
+49664,HC_1,perivascular cell,1569.0
+49923,HC_1,endothelial cell,1864.0
+50151,HC_1,pericyte,2358.0
+50173,HC_1,perivascular cell,6248.0
+50423,HC_1,pericyte,2518.0
+50534,HC_1,endothelial cell,1461.0
+50602,HC_1,endothelial cell,3190.0
+50899,HC_1,endothelial cell,6766.0
+50909,HC_1,endothelial cell,2035.0
+51186,HC_1,pericyte,4217.0
+51270,HC_1,endothelial cell,2058.0
+51288,HC_1,pericyte,2306.0
+51568,HC_1,endothelial cell,1300.0
+51855,HC_1,endothelial cell,1421.0
+52004,HC_1,perivascular cell,2182.0
+52297,HC_1,endothelial cell,2663.0
+52785,HC_1,endothelial cell,1443.0
+53272,HC_1,pericyte,3344.0
+53731,HC_1,endothelial cell,1541.0
+53932,HC_1,endothelial cell,2004.0
+54136,HC_1,endothelial cell,967.0
+54159,HC_1,endothelial cell,3484.0
+54181,HC_1,endothelial cell,3894.0
+54506,HC_1,pericyte,1599.0
+54537,HC_1,pericyte,4317.0
+54873,HC_1,endothelial cell,1032.0
+55154,HC_1,endothelial cell,2027.0
+55354,HC_1,pericyte,1741.0
+55631,HC_1,endothelial cell,935.0
+56402,HC_1,pericyte,2388.0
+56756,HC_1,perivascular cell,2276.0
+57028,HC_1,endothelial cell,3363.0
+57066,HC_1,endothelial cell,1755.0
+57114,HC_1,pericyte,2352.0
+57450,HC_1,endothelial cell,1845.0
+57462,HC_1,endothelial cell,1307.0
+58067,HC_1,pericyte,2607.0
+58430,HC_1,endothelial cell,3100.0
+58999,HC_1,endothelial cell,2217.0
+59624,HC_1,endothelial cell,2372.0
+60447,HC_1,endothelial cell,1668.0
+60455,HC_1,endothelial cell,5906.0
+60895,HC_1,endothelial cell,3993.0
+61043,HC_1,endothelial cell,2289.0
+61111,HC_1,endothelial cell,3340.0
+61497,HC_1,endothelial cell,1240.0
+61661,HC_1,perivascular cell,1521.0
+62434,HC_1,perivascular cell,3827.0
+62643,HC_1,endothelial cell,3114.0
+62827,HC_1,endothelial cell,1736.0
+63057,HC_1,endothelial cell,1324.0
+63586,HC_1,endothelial cell,2484.0
+63958,HC_1,pericyte,2321.0
+64085,HC_1,endothelial cell,1785.0
+64169,HC_1,endothelial cell,1789.0
+2207,HC_5,perivascular cell,4166.0
+20427,ALS_5,perivascular cell,2411.0
+20438,ALS_5,perivascular cell,3690.0
+23977,ALS_5,endothelial cell,3601.0
+24111,ALS_5,endothelial cell,2944.0
+24322,ALS_5,perivascular cell,5331.0
+29801,ALS_5,endothelial cell,3479.0
+30267,ALS_5,endothelial cell,1675.0
+30385,ALS_5,perivascular cell,5412.0
+30795,ALS_5,perivascular cell,3445.0
+31924,ALS_5,perivascular cell,4562.0
+33011,ALS_5,endothelial cell,2382.0
+34044,ALS_5,pericyte,2195.0
+35793,ALS_5,pericyte,4788.0
+42153,ALS_5,perivascular cell,3107.0
+42385,ALS_5,endothelial cell,2149.0
+42717,ALS_5,endothelial cell,1542.0
+42797,ALS_5,endothelial cell,1498.0
+43417,ALS_5,pericyte,2235.0
+44220,ALS_5,endothelial cell,2660.0
+44751,ALS_5,endothelial cell,3428.0
+45339,ALS_5,pericyte,2277.0
+46599,ALS_5,pericyte,3598.0
+47559,ALS_5,pericyte,2773.0
+48244,ALS_5,endothelial cell,1710.0
+48304,ALS_5,pericyte,2422.0
+48521,ALS_5,endothelial cell,2474.0
+48898,ALS_5,pericyte,3923.0
+50879,ALS_5,endothelial cell,1797.0
+51687,ALS_5,endothelial cell,1911.0
+52123,ALS_5,endothelial cell,1842.0
+52245,ALS_5,pericyte,2201.0
+52704,ALS_5,endothelial cell,4553.0
+53989,ALS_5,endothelial cell,2137.0
+53990,ALS_5,pericyte,2551.0
+54027,ALS_5,perivascular cell,3400.0
+54616,ALS_5,pericyte,2263.0
+54936,ALS_5,endothelial cell,1129.0
+56327,ALS_5,endothelial cell,2112.0
+57206,ALS_5,pericyte,3078.0
+57285,ALS_5,pericyte,2896.0
+57320,ALS_5,pericyte,2206.0
+60077,ALS_5,pericyte,1913.0
+61370,ALS_5,pericyte,5196.0
+61811,ALS_5,pericyte,2757.0
+62206,ALS_5,endothelial cell,2301.0
+62650,ALS_5,pericyte,1312.0
+62669,ALS_5,endothelial cell,2097.0
+63880,ALS_5,perivascular cell,4219.0
+64428,ALS_5,pericyte,2541.0
+64674,ALS_7,pericyte,2844.0
+64759,ALS_7,endothelial cell,2392.0
+64763,ALS_7,endothelial cell,1437.0
+64796,ALS_7,endothelial cell,843.0
+64827,ALS_7,endothelial cell,1117.0
+64957,ALS_7,pericyte,976.0
+64984,ALS_7,endothelial cell,1431.0
+65160,ALS_7,endothelial cell,1229.0
+65182,ALS_7,perivascular cell,701.0
+65214,ALS_7,endothelial cell,1523.0
+65402,ALS_7,endothelial cell,1289.0
+65498,ALS_7,endothelial cell,2018.0
+65508,ALS_7,endothelial cell,809.0
+65597,ALS_7,endothelial cell,825.0
+65601,ALS_7,endothelial cell,563.0
+65717,ALS_7,endothelial cell,6864.0
+65734,ALS_7,perivascular cell,881.0
+66054,ALS_7,endothelial cell,1822.0
+66060,ALS_7,endothelial cell,543.0
+66096,ALS_7,perivascular cell,794.0
+66216,ALS_7,endothelial cell,1045.0
+66239,ALS_7,pericyte,501.0
+66280,ALS_7,endothelial cell,3305.0
+66298,ALS_7,endothelial cell,1794.0
+66366,ALS_7,endothelial cell,2958.0
+66400,ALS_7,endothelial cell,4037.0
+66414,ALS_7,endothelial cell,828.0
+66445,ALS_7,endothelial cell,1100.0
+66463,ALS_7,endothelial cell,626.0
+66675,ALS_7,perivascular cell,711.0
+66763,ALS_7,endothelial cell,915.0
+66777,ALS_7,perivascular cell,939.0
+66807,ALS_7,pericyte,619.0
+66834,ALS_7,perivascular cell,1093.0
+66909,ALS_7,perivascular cell,617.0
+66914,ALS_7,endothelial cell,2099.0
+67063,ALS_7,endothelial cell,1450.0
+67134,ALS_7,endothelial cell,969.0
+67282,ALS_7,endothelial cell,1011.0
+67457,ALS_7,endothelial cell,2861.0
+67460,ALS_7,endothelial cell,1415.0
+67507,ALS_7,perivascular cell,639.0
+67521,ALS_7,endothelial cell,751.0
+67532,ALS_7,endothelial cell,2892.0
+67569,ALS_7,perivascular cell,861.0
+67644,ALS_7,endothelial cell,1157.0
+67835,ALS_7,perivascular cell,677.0
+67857,ALS_7,perivascular cell,806.0
+67860,ALS_7,pericyte,4453.0
+67865,ALS_7,pericyte,933.0
+67870,ALS_7,endothelial cell,1540.0
+67924,ALS_7,perivascular cell,904.0
+67941,ALS_7,endothelial cell,1840.0
+68039,ALS_7,perivascular cell,1337.0
+68055,ALS_7,pericyte,2839.0
+68075,ALS_7,perivascular cell,738.0
+68085,ALS_7,perivascular cell,1030.0
+68279,ALS_7,endothelial cell,6422.0
+68377,ALS_7,endothelial cell,1105.0
+68453,ALS_7,endothelial cell,777.0
+68464,ALS_7,perivascular cell,1445.0
+68558,ALS_7,endothelial cell,942.0
+68573,ALS_7,endothelial cell,909.0
+68605,ALS_7,perivascular cell,1300.0
+68653,ALS_7,endothelial cell,857.0
+68848,ALS_7,perivascular cell,1416.0
+68924,ALS_7,pericyte,2155.0
+68952,ALS_7,endothelial cell,991.0
+69045,ALS_7,endothelial cell,952.0
+69067,ALS_7,pericyte,774.0
+69110,ALS_7,endothelial cell,1030.0
+69186,ALS_7,endothelial cell,2533.0
+69372,ALS_7,pericyte,889.0
+69418,ALS_7,pericyte,1115.0
+69446,ALS_7,endothelial cell,822.0
+69553,ALS_7,perivascular cell,626.0
+69635,ALS_7,pericyte,1593.0
+69653,ALS_7,endothelial cell,4310.0
+69678,ALS_7,perivascular cell,1387.0
+69761,ALS_7,endothelial cell,725.0
+69800,ALS_7,endothelial cell,776.0
+69803,ALS_7,pericyte,1590.0
+69849,ALS_7,endothelial cell,1525.0
+69926,ALS_7,endothelial cell,877.0
+70144,ALS_7,pericyte,1541.0
+70246,ALS_7,endothelial cell,1514.0
+70277,ALS_7,endothelial cell,2146.0
+70286,ALS_7,endothelial cell,1218.0
+70432,ALS_7,endothelial cell,922.0
+70438,ALS_7,endothelial cell,1098.0
+70481,ALS_7,endothelial cell,1338.0
+70486,ALS_7,endothelial cell,1554.0
+70662,ALS_7,endothelial cell,631.0
+70707,ALS_7,endothelial cell,632.0
+70752,ALS_7,endothelial cell,1870.0
+70795,ALS_7,endothelial cell,765.0
+70840,ALS_7,pericyte,618.0
+70849,ALS_7,endothelial cell,2009.0
+71030,ALS_7,endothelial cell,814.0
+71143,ALS_7,pericyte,875.0
+71155,ALS_7,endothelial cell,647.0
+71184,ALS_7,endothelial cell,2167.0
+71188,ALS_7,endothelial cell,2814.0
+71191,ALS_7,endothelial cell,584.0
+71258,ALS_7,perivascular cell,1377.0
+71367,ALS_7,endothelial cell,788.0
+71410,ALS_7,endothelial cell,1059.0
+71446,ALS_7,perivascular cell,568.0
+71457,ALS_7,endothelial cell,1172.0
+71520,ALS_7,endothelial cell,999.0
+71595,ALS_7,endothelial cell,4872.0
+71598,ALS_7,endothelial cell,882.0
+71654,ALS_7,endothelial cell,729.0
+71674,ALS_7,perivascular cell,753.0
+71690,ALS_7,endothelial cell,1029.0
+71737,ALS_7,endothelial cell,1918.0
+71889,ALS_7,perivascular cell,665.0
+71914,ALS_7,perivascular cell,1764.0
+71919,ALS_7,perivascular cell,619.0
+71940,ALS_7,perivascular cell,8193.0
+71957,ALS_7,endothelial cell,1367.0
+72102,ALS_7,endothelial cell,3190.0
+72220,ALS_7,endothelial cell,2214.0
+72305,ALS_7,endothelial cell,1223.0
+72315,ALS_7,pericyte,1219.0
+72351,ALS_7,endothelial cell,4064.0
+72409,ALS_7,endothelial cell,900.0
+72423,ALS_7,pericyte,5382.0
+72434,ALS_7,endothelial cell,2523.0
+72471,ALS_7,endothelial cell,1647.0
+72677,ALS_7,endothelial cell,517.0
+72749,ALS_7,endothelial cell,2471.0
+72757,ALS_7,pericyte,1012.0
+72971,ALS_7,pericyte,785.0
+73022,ALS_7,perivascular cell,900.0
+73242,ALS_7,endothelial cell,4493.0
+73293,ALS_7,pericyte,1454.0
+73309,ALS_7,pericyte,970.0
+73370,ALS_7,endothelial cell,1254.0
+73387,ALS_7,endothelial cell,1097.0
+73428,ALS_7,perivascular cell,1717.0
+73509,ALS_7,endothelial cell,977.0
+73550,ALS_7,endothelial cell,6857.0
+73613,ALS_7,endothelial cell,876.0
+73650,ALS_7,endothelial cell,703.0
+73774,ALS_7,pericyte,1097.0
+73886,ALS_7,pericyte,1084.0
+74137,ALS_7,perivascular cell,855.0
+74253,ALS_7,endothelial cell,1539.0
+74492,ALS_7,endothelial cell,2912.0
+74528,ALS_7,perivascular cell,567.0
+74547,ALS_7,perivascular cell,502.0
+74550,ALS_7,pericyte,566.0
+74559,ALS_7,endothelial cell,1297.0
+74600,ALS_7,endothelial cell,3108.0
+74632,ALS_7,endothelial cell,1218.0
+74663,ALS_7,endothelial cell,2757.0
+74697,ALS_7,endothelial cell,1185.0
+74724,ALS_7,perivascular cell,694.0
+74787,ALS_7,endothelial cell,1388.0
+74893,ALS_7,pericyte,583.0
+74927,ALS_7,endothelial cell,586.0
+74956,ALS_7,endothelial cell,3973.0
+75028,ALS_7,endothelial cell,1646.0
+75141,ALS_7,endothelial cell,2055.0
+75165,ALS_7,perivascular cell,511.0
+75255,ALS_7,pericyte,2157.0
+20600,ALS_4,pericyte,2302.0
+21179,ALS_4,perivascular cell,3952.0
+22916,ALS_4,perivascular cell,3948.0
+24352,ALS_3,endothelial cell,2949.0
+24654,ALS_4,endothelial cell,2803.0
+26358,ALS_4,pericyte,3267.0
+26364,ALS_4,endothelial cell,2121.0
+27820,ALS_4,perivascular cell,3843.0
+28606,ALS_3,perivascular cell,6976.0
+28878,ALS_4,pericyte,5526.0
+28994,ALS_3,perivascular cell,5483.0
+30465,ALS_3,perivascular cell,4796.0
+30804,ALS_3,endothelial cell,3068.0
+31684,ALS_4,endothelial cell,2169.0
+32407,ALS_3,endothelial cell,4763.0
+32781,ALS_4,pericyte,3788.0
+32952,ALS_4,perivascular cell,3501.0
+34257,ALS_3,pericyte,2603.0
+42047,ALS_4,endothelial cell,1780.0
+42248,ALS_4,perivascular cell,3309.0
+42450,ALS_4,perivascular cell,5622.0
+47227,ALS_4,endothelial cell,1337.0
+51665,ALS_4,endothelial cell,2108.0
+53052,ALS_4,endothelial cell,1092.0
+53983,ALS_4,endothelial cell,1982.0
+54296,ALS_4,pericyte,2539.0
+54861,ALS_4,pericyte,1229.0
+56016,ALS_4,perivascular cell,2488.0
+59660,ALS_4,endothelial cell,2144.0
+60832,ALS_4,pericyte,1194.0
+61261,ALS_4,pericyte,1381.0
+63442,ALS_4,endothelial cell,2614.0

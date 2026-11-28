@@ -1,0 +1,988 @@
+fold,idx,y,orig_depth,target,expr,scgpt
+1,14975,endothelial cell,5108.0,original,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,original,pericyte,pericyte
+1,16649,endothelial cell,6838.0,original,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,original,pericyte,pericyte
+1,17709,endothelial cell,2806.0,original,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,original,pericyte,pericyte
+1,18339,endothelial cell,3811.0,original,endothelial cell,endothelial cell
+1,18591,perivascular cell,6393.0,original,perivascular cell,perivascular cell
+1,19129,endothelial cell,3493.0,original,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,original,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,original,pericyte,pericyte
+1,20241,pericyte,3767.0,original,pericyte,pericyte
+1,20502,pericyte,2737.0,original,pericyte,pericyte
+1,20798,perivascular cell,3066.0,original,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,original,perivascular cell,perivascular cell
+1,21828,endothelial cell,3227.0,original,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,original,perivascular cell,perivascular cell
+1,25000,perivascular cell,5284.0,original,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,original,pericyte,pericyte
+1,25684,perivascular cell,4972.0,original,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,original,perivascular cell,perivascular cell
+1,27216,perivascular cell,3795.0,original,perivascular cell,perivascular cell
+1,27425,perivascular cell,6618.0,original,perivascular cell,perivascular cell
+1,27894,pericyte,5890.0,original,pericyte,pericyte
+1,28471,perivascular cell,3064.0,original,perivascular cell,perivascular cell
+1,28628,endothelial cell,4057.0,original,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,original,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,original,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,original,perivascular cell,perivascular cell
+1,30910,pericyte,2858.0,original,pericyte,pericyte
+1,31242,endothelial cell,5927.0,original,endothelial cell,endothelial cell
+1,32205,perivascular cell,4793.0,original,perivascular cell,perivascular cell
+1,32231,pericyte,2961.0,original,pericyte,pericyte
+1,32723,perivascular cell,3445.0,original,perivascular cell,perivascular cell
+1,32943,endothelial cell,3585.0,original,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,original,perivascular cell,perivascular cell
+1,35840,perivascular cell,2538.0,original,perivascular cell,perivascular cell
+1,35860,endothelial cell,3529.0,original,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,original,endothelial cell,endothelial cell
+1,41522,endothelial cell,4403.0,original,endothelial cell,endothelial cell
+1,42293,pericyte,5229.0,original,pericyte,pericyte
+1,43876,perivascular cell,3011.0,original,perivascular cell,perivascular cell
+1,46461,endothelial cell,6728.0,original,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,original,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,original,pericyte,pericyte
+1,50277,endothelial cell,2912.0,original,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,original,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,original,endothelial cell,endothelial cell
+1,51617,endothelial cell,5810.0,original,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,original,pericyte,pericyte
+1,54154,endothelial cell,2509.0,original,endothelial cell,endothelial cell
+1,54198,pericyte,3543.0,original,pericyte,pericyte
+1,57084,endothelial cell,5000.0,original,endothelial cell,endothelial cell
+1,57528,endothelial cell,2640.0,original,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,original,pericyte,pericyte
+1,59240,perivascular cell,3077.0,original,perivascular cell,perivascular cell
+1,60233,pericyte,2933.0,original,pericyte,pericyte
+1,61138,pericyte,5873.0,original,pericyte,pericyte
+1,63814,endothelial cell,4907.0,original,endothelial cell,endothelial cell
+1,14975,endothelial cell,5108.0,2000,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,2000,pericyte,pericyte
+1,16649,endothelial cell,6838.0,2000,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,2000,pericyte,pericyte
+1,17709,endothelial cell,2806.0,2000,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,2000,pericyte,pericyte
+1,18339,endothelial cell,3811.0,2000,endothelial cell,endothelial cell
+1,18591,perivascular cell,6393.0,2000,perivascular cell,perivascular cell
+1,19129,endothelial cell,3493.0,2000,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,2000,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,2000,pericyte,pericyte
+1,20241,pericyte,3767.0,2000,pericyte,pericyte
+1,20502,pericyte,2737.0,2000,pericyte,pericyte
+1,20798,perivascular cell,3066.0,2000,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,2000,perivascular cell,perivascular cell
+1,21828,endothelial cell,3227.0,2000,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,2000,perivascular cell,perivascular cell
+1,25000,perivascular cell,5284.0,2000,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,2000,pericyte,pericyte
+1,25684,perivascular cell,4972.0,2000,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,2000,perivascular cell,perivascular cell
+1,27216,perivascular cell,3795.0,2000,perivascular cell,perivascular cell
+1,27425,perivascular cell,6618.0,2000,perivascular cell,perivascular cell
+1,27894,pericyte,5890.0,2000,pericyte,pericyte
+1,28471,perivascular cell,3064.0,2000,perivascular cell,perivascular cell
+1,28628,endothelial cell,4057.0,2000,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,2000,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,2000,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,2000,perivascular cell,perivascular cell
+1,30910,pericyte,2858.0,2000,pericyte,pericyte
+1,31242,endothelial cell,5927.0,2000,endothelial cell,endothelial cell
+1,32205,perivascular cell,4793.0,2000,perivascular cell,perivascular cell
+1,32231,pericyte,2961.0,2000,pericyte,pericyte
+1,32723,perivascular cell,3445.0,2000,perivascular cell,perivascular cell
+1,32943,endothelial cell,3585.0,2000,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,2000,perivascular cell,perivascular cell
+1,35840,perivascular cell,2538.0,2000,perivascular cell,perivascular cell
+1,35860,endothelial cell,3529.0,2000,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,2000,endothelial cell,endothelial cell
+1,41522,endothelial cell,4403.0,2000,endothelial cell,endothelial cell
+1,42293,pericyte,5229.0,2000,pericyte,pericyte
+1,43876,perivascular cell,3011.0,2000,perivascular cell,perivascular cell
+1,46461,endothelial cell,6728.0,2000,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,2000,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,2000,pericyte,pericyte
+1,50277,endothelial cell,2912.0,2000,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,2000,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,2000,endothelial cell,endothelial cell
+1,51617,endothelial cell,5810.0,2000,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,2000,pericyte,pericyte
+1,54154,endothelial cell,2509.0,2000,endothelial cell,endothelial cell
+1,54198,pericyte,3543.0,2000,pericyte,pericyte
+1,57084,endothelial cell,5000.0,2000,endothelial cell,endothelial cell
+1,57528,endothelial cell,2640.0,2000,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,2000,pericyte,pericyte
+1,59240,perivascular cell,3077.0,2000,perivascular cell,perivascular cell
+1,60233,pericyte,2933.0,2000,pericyte,pericyte
+1,61138,pericyte,5873.0,2000,pericyte,pericyte
+1,63814,endothelial cell,4907.0,2000,endothelial cell,endothelial cell
+1,14975,endothelial cell,5108.0,1500,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,1500,pericyte,pericyte
+1,16649,endothelial cell,6838.0,1500,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,1500,pericyte,pericyte
+1,17709,endothelial cell,2806.0,1500,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,1500,pericyte,pericyte
+1,18339,endothelial cell,3811.0,1500,endothelial cell,endothelial cell
+1,18591,perivascular cell,6393.0,1500,perivascular cell,perivascular cell
+1,19129,endothelial cell,3493.0,1500,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,1500,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,1500,pericyte,pericyte
+1,20241,pericyte,3767.0,1500,pericyte,pericyte
+1,20502,pericyte,2737.0,1500,pericyte,pericyte
+1,20798,perivascular cell,3066.0,1500,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,1500,perivascular cell,perivascular cell
+1,21828,endothelial cell,3227.0,1500,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,1500,perivascular cell,perivascular cell
+1,25000,perivascular cell,5284.0,1500,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,1500,pericyte,pericyte
+1,25684,perivascular cell,4972.0,1500,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,1500,perivascular cell,perivascular cell
+1,27216,perivascular cell,3795.0,1500,perivascular cell,perivascular cell
+1,27425,perivascular cell,6618.0,1500,perivascular cell,perivascular cell
+1,27894,pericyte,5890.0,1500,pericyte,pericyte
+1,28471,perivascular cell,3064.0,1500,perivascular cell,perivascular cell
+1,28628,endothelial cell,4057.0,1500,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,1500,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,1500,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,1500,perivascular cell,perivascular cell
+1,30910,pericyte,2858.0,1500,pericyte,pericyte
+1,31242,endothelial cell,5927.0,1500,endothelial cell,endothelial cell
+1,32205,perivascular cell,4793.0,1500,perivascular cell,perivascular cell
+1,32231,pericyte,2961.0,1500,pericyte,pericyte
+1,32723,perivascular cell,3445.0,1500,perivascular cell,perivascular cell
+1,32943,endothelial cell,3585.0,1500,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,1500,perivascular cell,perivascular cell
+1,35840,perivascular cell,2538.0,1500,perivascular cell,perivascular cell
+1,35860,endothelial cell,3529.0,1500,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,1500,endothelial cell,endothelial cell
+1,41522,endothelial cell,4403.0,1500,endothelial cell,endothelial cell
+1,42293,pericyte,5229.0,1500,pericyte,pericyte
+1,43876,perivascular cell,3011.0,1500,perivascular cell,perivascular cell
+1,46461,endothelial cell,6728.0,1500,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,1500,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,1500,pericyte,pericyte
+1,50277,endothelial cell,2912.0,1500,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,1500,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,1500,endothelial cell,endothelial cell
+1,51617,endothelial cell,5810.0,1500,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,1500,pericyte,pericyte
+1,54154,endothelial cell,2509.0,1500,endothelial cell,endothelial cell
+1,54198,pericyte,3543.0,1500,pericyte,pericyte
+1,57084,endothelial cell,5000.0,1500,endothelial cell,endothelial cell
+1,57528,endothelial cell,2640.0,1500,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,1500,pericyte,pericyte
+1,59240,perivascular cell,3077.0,1500,perivascular cell,perivascular cell
+1,60233,pericyte,2933.0,1500,pericyte,pericyte
+1,61138,pericyte,5873.0,1500,pericyte,pericyte
+1,63814,endothelial cell,4907.0,1500,endothelial cell,endothelial cell
+1,14975,endothelial cell,5108.0,1000,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,1000,pericyte,perivascular cell
+1,16649,endothelial cell,6838.0,1000,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,1000,pericyte,pericyte
+1,17709,endothelial cell,2806.0,1000,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,1000,pericyte,pericyte
+1,18339,endothelial cell,3811.0,1000,endothelial cell,endothelial cell
+1,18591,perivascular cell,6393.0,1000,perivascular cell,perivascular cell
+1,19129,endothelial cell,3493.0,1000,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,1000,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,1000,pericyte,pericyte
+1,20241,pericyte,3767.0,1000,pericyte,pericyte
+1,20502,pericyte,2737.0,1000,pericyte,pericyte
+1,20798,perivascular cell,3066.0,1000,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,1000,perivascular cell,perivascular cell
+1,21828,endothelial cell,3227.0,1000,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,1000,perivascular cell,perivascular cell
+1,25000,perivascular cell,5284.0,1000,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,1000,pericyte,pericyte
+1,25684,perivascular cell,4972.0,1000,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,1000,perivascular cell,perivascular cell
+1,27216,perivascular cell,3795.0,1000,perivascular cell,perivascular cell
+1,27425,perivascular cell,6618.0,1000,perivascular cell,perivascular cell
+1,27894,pericyte,5890.0,1000,pericyte,pericyte
+1,28471,perivascular cell,3064.0,1000,perivascular cell,perivascular cell
+1,28628,endothelial cell,4057.0,1000,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,1000,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,1000,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,1000,perivascular cell,perivascular cell
+1,30910,pericyte,2858.0,1000,pericyte,pericyte
+1,31242,endothelial cell,5927.0,1000,endothelial cell,endothelial cell
+1,32205,perivascular cell,4793.0,1000,perivascular cell,perivascular cell
+1,32231,pericyte,2961.0,1000,pericyte,pericyte
+1,32723,perivascular cell,3445.0,1000,perivascular cell,perivascular cell
+1,32943,endothelial cell,3585.0,1000,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,1000,perivascular cell,perivascular cell
+1,35840,perivascular cell,2538.0,1000,perivascular cell,perivascular cell
+1,35860,endothelial cell,3529.0,1000,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,1000,endothelial cell,endothelial cell
+1,41522,endothelial cell,4403.0,1000,endothelial cell,endothelial cell
+1,42293,pericyte,5229.0,1000,pericyte,pericyte
+1,43876,perivascular cell,3011.0,1000,oligodendrocyte,oligodendrocyte
+1,46461,endothelial cell,6728.0,1000,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,1000,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,1000,pericyte,pericyte
+1,50277,endothelial cell,2912.0,1000,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,1000,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,1000,endothelial cell,endothelial cell
+1,51617,endothelial cell,5810.0,1000,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,1000,pericyte,pericyte
+1,54154,endothelial cell,2509.0,1000,endothelial cell,endothelial cell
+1,54198,pericyte,3543.0,1000,pericyte,pericyte
+1,57084,endothelial cell,5000.0,1000,endothelial cell,endothelial cell
+1,57528,endothelial cell,2640.0,1000,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,1000,pericyte,pericyte
+1,59240,perivascular cell,3077.0,1000,perivascular cell,perivascular cell
+1,60233,pericyte,2933.0,1000,pericyte,pericyte
+1,61138,pericyte,5873.0,1000,pericyte,pericyte
+1,63814,endothelial cell,4907.0,1000,endothelial cell,endothelial cell
+1,14975,endothelial cell,5108.0,800,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,800,pericyte,pericyte
+1,16649,endothelial cell,6838.0,800,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,800,pericyte,pericyte
+1,17709,endothelial cell,2806.0,800,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,800,pericyte,pericyte
+1,18339,endothelial cell,3811.0,800,endothelial cell,endothelial cell
+1,18591,perivascular cell,6393.0,800,perivascular cell,perivascular cell
+1,19129,endothelial cell,3493.0,800,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,800,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,800,pericyte,perivascular cell
+1,20241,pericyte,3767.0,800,pericyte,pericyte
+1,20502,pericyte,2737.0,800,pericyte,pericyte
+1,20798,perivascular cell,3066.0,800,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,800,perivascular cell,perivascular cell
+1,21828,endothelial cell,3227.0,800,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,800,perivascular cell,perivascular cell
+1,25000,perivascular cell,5284.0,800,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,800,pericyte,pericyte
+1,25684,perivascular cell,4972.0,800,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,800,perivascular cell,oligodendrocyte
+1,27216,perivascular cell,3795.0,800,perivascular cell,perivascular cell
+1,27425,perivascular cell,6618.0,800,perivascular cell,perivascular cell
+1,27894,pericyte,5890.0,800,pericyte,pericyte
+1,28471,perivascular cell,3064.0,800,perivascular cell,perivascular cell
+1,28628,endothelial cell,4057.0,800,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,800,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,800,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,800,perivascular cell,perivascular cell
+1,30910,pericyte,2858.0,800,pericyte,pericyte
+1,31242,endothelial cell,5927.0,800,microglial cell,microglial cell
+1,32205,perivascular cell,4793.0,800,perivascular cell,perivascular cell
+1,32231,pericyte,2961.0,800,pericyte,pericyte
+1,32723,perivascular cell,3445.0,800,perivascular cell,perivascular cell
+1,32943,endothelial cell,3585.0,800,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,800,perivascular cell,perivascular cell
+1,35840,perivascular cell,2538.0,800,perivascular cell,perivascular cell
+1,35860,endothelial cell,3529.0,800,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,800,endothelial cell,endothelial cell
+1,41522,endothelial cell,4403.0,800,endothelial cell,endothelial cell
+1,42293,pericyte,5229.0,800,pericyte,oligodendrocyte
+1,43876,perivascular cell,3011.0,800,perivascular cell,oligodendrocyte
+1,46461,endothelial cell,6728.0,800,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,800,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,800,pericyte,pericyte
+1,50277,endothelial cell,2912.0,800,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,800,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,800,endothelial cell,endothelial cell
+1,51617,endothelial cell,5810.0,800,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,800,pericyte,pericyte
+1,54154,endothelial cell,2509.0,800,endothelial cell,endothelial cell
+1,54198,pericyte,3543.0,800,pericyte,pericyte
+1,57084,endothelial cell,5000.0,800,endothelial cell,endothelial cell
+1,57528,endothelial cell,2640.0,800,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,800,pericyte,pericyte
+1,59240,perivascular cell,3077.0,800,perivascular cell,perivascular cell
+1,60233,pericyte,2933.0,800,pericyte,pericyte
+1,61138,pericyte,5873.0,800,pericyte,pericyte
+1,63814,endothelial cell,4907.0,800,endothelial cell,endothelial cell
+1,14975,endothelial cell,5108.0,600,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,600,pericyte,perivascular cell
+1,16649,endothelial cell,6838.0,600,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,600,pericyte,pericyte
+1,17709,endothelial cell,2806.0,600,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,600,pericyte,pericyte
+1,18339,endothelial cell,3811.0,600,endothelial cell,endothelial cell
+1,18591,perivascular cell,6393.0,600,perivascular cell,perivascular cell
+1,19129,endothelial cell,3493.0,600,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,600,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,600,pericyte,pericyte
+1,20241,pericyte,3767.0,600,pericyte,pericyte
+1,20502,pericyte,2737.0,600,pericyte,pericyte
+1,20798,perivascular cell,3066.0,600,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,600,perivascular cell,oligodendrocyte
+1,21828,endothelial cell,3227.0,600,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,600,perivascular cell,perivascular cell
+1,25000,perivascular cell,5284.0,600,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,600,pericyte,pericyte
+1,25684,perivascular cell,4972.0,600,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,600,perivascular cell,perivascular cell
+1,27216,perivascular cell,3795.0,600,perivascular cell,perivascular cell
+1,27425,perivascular cell,6618.0,600,perivascular cell,perivascular cell
+1,27894,pericyte,5890.0,600,pericyte,pericyte
+1,28471,perivascular cell,3064.0,600,perivascular cell,perivascular cell
+1,28628,endothelial cell,4057.0,600,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,600,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,600,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,600,perivascular cell,perivascular cell
+1,30910,pericyte,2858.0,600,pericyte,pericyte
+1,31242,endothelial cell,5927.0,600,endothelial cell,microglial cell
+1,32205,perivascular cell,4793.0,600,perivascular cell,perivascular cell
+1,32231,pericyte,2961.0,600,pericyte,pericyte
+1,32723,perivascular cell,3445.0,600,perivascular cell,oligodendrocyte
+1,32943,endothelial cell,3585.0,600,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,600,perivascular cell,perivascular cell
+1,35840,perivascular cell,2538.0,600,perivascular cell,pericyte
+1,35860,endothelial cell,3529.0,600,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,600,endothelial cell,endothelial cell
+1,41522,endothelial cell,4403.0,600,endothelial cell,endothelial cell
+1,42293,pericyte,5229.0,600,pericyte,oligodendrocyte
+1,43876,perivascular cell,3011.0,600,perivascular cell,oligodendrocyte
+1,46461,endothelial cell,6728.0,600,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,600,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,600,pericyte,pericyte
+1,50277,endothelial cell,2912.0,600,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,600,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,600,endothelial cell,endothelial cell
+1,51617,endothelial cell,5810.0,600,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,600,pericyte,pericyte
+1,54154,endothelial cell,2509.0,600,endothelial cell,endothelial cell
+1,54198,pericyte,3543.0,600,pericyte,pericyte
+1,57084,endothelial cell,5000.0,600,pericyte,pericyte
+1,57528,endothelial cell,2640.0,600,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,600,pericyte,pericyte
+1,59240,perivascular cell,3077.0,600,perivascular cell,perivascular cell
+1,60233,pericyte,2933.0,600,pericyte,pericyte
+1,61138,pericyte,5873.0,600,pericyte,pericyte
+1,63814,endothelial cell,4907.0,600,endothelial cell,endothelial cell
+1,14975,endothelial cell,5108.0,400,endothelial cell,endothelial cell
+1,16324,pericyte,5255.0,400,pericyte,pericyte
+1,16649,endothelial cell,6838.0,400,endothelial cell,endothelial cell
+1,17048,pericyte,4370.0,400,pericyte,oligodendrocyte
+1,17709,endothelial cell,2806.0,400,endothelial cell,endothelial cell
+1,18153,pericyte,4749.0,400,pericyte,pericyte
+1,18339,endothelial cell,3811.0,400,endothelial cell,oligodendrocyte
+1,18591,perivascular cell,6393.0,400,oligodendrocyte,perivascular cell
+1,19129,endothelial cell,3493.0,400,endothelial cell,endothelial cell
+1,19941,endothelial cell,4877.0,400,endothelial cell,endothelial cell
+1,19990,pericyte,4193.0,400,pericyte,endothelial cell
+1,20241,pericyte,3767.0,400,pericyte,pericyte
+1,20502,pericyte,2737.0,400,pericyte,pericyte
+1,20798,perivascular cell,3066.0,400,perivascular cell,perivascular cell
+1,21823,perivascular cell,3458.0,400,oligodendrocyte,oligodendrocyte
+1,21828,endothelial cell,3227.0,400,endothelial cell,endothelial cell
+1,24286,perivascular cell,5732.0,400,perivascular cell,oligodendrocyte
+1,25000,perivascular cell,5284.0,400,perivascular cell,perivascular cell
+1,25523,pericyte,2678.0,400,pericyte,oligodendrocyte
+1,25684,perivascular cell,4972.0,400,perivascular cell,perivascular cell
+1,26286,perivascular cell,4976.0,400,perivascular cell,perivascular cell
+1,27216,perivascular cell,3795.0,400,perivascular cell,oligodendrocyte
+1,27425,perivascular cell,6618.0,400,perivascular cell,oligodendrocyte
+1,27894,pericyte,5890.0,400,pericyte,pericyte
+1,28471,perivascular cell,3064.0,400,perivascular cell,pericyte
+1,28628,endothelial cell,4057.0,400,endothelial cell,endothelial cell
+1,29454,endothelial cell,3346.0,400,endothelial cell,endothelial cell
+1,29862,endothelial cell,10043.0,400,endothelial cell,endothelial cell
+1,30362,perivascular cell,2872.0,400,perivascular cell,oligodendrocyte
+1,30910,pericyte,2858.0,400,pericyte,pericyte
+1,31242,endothelial cell,5927.0,400,microglial cell,central nervous system macrophage
+1,32205,perivascular cell,4793.0,400,perivascular cell,oligodendrocyte
+1,32231,pericyte,2961.0,400,pericyte,pericyte
+1,32723,perivascular cell,3445.0,400,perivascular cell,perivascular cell
+1,32943,endothelial cell,3585.0,400,endothelial cell,endothelial cell
+1,34709,perivascular cell,2559.0,400,perivascular cell,oligodendrocyte
+1,35840,perivascular cell,2538.0,400,perivascular cell,perivascular cell
+1,35860,endothelial cell,3529.0,400,endothelial cell,endothelial cell
+1,37869,endothelial cell,11455.0,400,oligodendrocyte,oligodendrocyte
+1,41522,endothelial cell,4403.0,400,endothelial cell,oligodendrocyte
+1,42293,pericyte,5229.0,400,pericyte,pericyte
+1,43876,perivascular cell,3011.0,400,oligodendrocyte,oligodendrocyte
+1,46461,endothelial cell,6728.0,400,endothelial cell,endothelial cell
+1,49552,endothelial cell,3779.0,400,endothelial cell,endothelial cell
+1,49789,pericyte,3757.0,400,pericyte,pericyte
+1,50277,endothelial cell,2912.0,400,endothelial cell,endothelial cell
+1,50751,endothelial cell,3131.0,400,endothelial cell,endothelial cell
+1,51461,endothelial cell,3158.0,400,endothelial cell,microglial cell
+1,51617,endothelial cell,5810.0,400,endothelial cell,endothelial cell
+1,51667,pericyte,3930.0,400,pericyte,oligodendrocyte
+1,54154,endothelial cell,2509.0,400,endothelial cell,oligodendrocyte
+1,54198,pericyte,3543.0,400,pericyte,pericyte
+1,57084,endothelial cell,5000.0,400,oligodendrocyte,oligodendrocyte
+1,57528,endothelial cell,2640.0,400,endothelial cell,endothelial cell
+1,58952,pericyte,3333.0,400,pericyte,pericyte
+1,59240,perivascular cell,3077.0,400,oligodendrocyte,perivascular cell
+1,60233,pericyte,2933.0,400,pericyte,pericyte
+1,61138,pericyte,5873.0,400,pericyte,pericyte
+1,63814,endothelial cell,4907.0,400,endothelial cell,endothelial cell
+2,2151,endothelial cell,3245.0,original,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,original,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,original,endothelial cell,endothelial cell
+2,7248,endothelial cell,3297.0,original,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,original,perivascular cell,perivascular cell
+2,8766,perivascular cell,3741.0,original,perivascular cell,perivascular cell
+2,2151,endothelial cell,3245.0,2000,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,2000,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,2000,endothelial cell,endothelial cell
+2,7248,endothelial cell,3297.0,2000,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,2000,perivascular cell,perivascular cell
+2,8766,perivascular cell,3741.0,2000,perivascular cell,perivascular cell
+2,2151,endothelial cell,3245.0,1500,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,1500,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,1500,endothelial cell,endothelial cell
+2,7248,endothelial cell,3297.0,1500,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,1500,perivascular cell,perivascular cell
+2,8766,perivascular cell,3741.0,1500,perivascular cell,perivascular cell
+2,2151,endothelial cell,3245.0,1000,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,1000,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,1000,endothelial cell,endothelial cell
+2,7248,endothelial cell,3297.0,1000,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,1000,perivascular cell,perivascular cell
+2,8766,perivascular cell,3741.0,1000,perivascular cell,perivascular cell
+2,2151,endothelial cell,3245.0,800,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,800,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,800,endothelial cell,endothelial cell
+2,7248,endothelial cell,3297.0,800,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,800,perivascular cell,oligodendrocyte
+2,8766,perivascular cell,3741.0,800,perivascular cell,perivascular cell
+2,2151,endothelial cell,3245.0,600,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,600,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,600,oligodendrocyte,endothelial cell
+2,7248,endothelial cell,3297.0,600,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,600,oligodendrocyte precursor cell,perivascular cell
+2,8766,perivascular cell,3741.0,600,perivascular cell,perivascular cell
+2,2151,endothelial cell,3245.0,400,endothelial cell,endothelial cell
+2,4250,endothelial cell,16838.0,400,endothelial cell,endothelial cell
+2,4963,endothelial cell,3175.0,400,oligodendrocyte,endothelial cell
+2,7248,endothelial cell,3297.0,400,endothelial cell,endothelial cell
+2,8542,perivascular cell,3457.0,400,perivascular cell,oligodendrocyte
+2,8766,perivascular cell,3741.0,400,perivascular cell,perivascular cell
+3,234,perivascular cell,3547.0,original,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,original,endothelial cell,endothelial cell
+3,6538,endothelial cell,2987.0,original,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,original,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,original,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,original,pericyte,pericyte
+3,12995,endothelial cell,5706.0,original,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,original,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,original,perivascular cell,perivascular cell
+3,43221,perivascular cell,2796.0,original,perivascular cell,perivascular cell
+3,45305,perivascular cell,3688.0,original,perivascular cell,perivascular cell
+3,45938,endothelial cell,3711.0,original,endothelial cell,endothelial cell
+3,46457,endothelial cell,2546.0,original,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,original,pericyte,pericyte
+3,47598,endothelial cell,3747.0,original,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,original,perivascular cell,perivascular cell
+3,49139,pericyte,2594.0,original,pericyte,pericyte
+3,50173,perivascular cell,6248.0,original,perivascular cell,perivascular cell
+3,50423,pericyte,2518.0,original,pericyte,pericyte
+3,50602,endothelial cell,3190.0,original,endothelial cell,endothelial cell
+3,50899,endothelial cell,6766.0,original,endothelial cell,endothelial cell
+3,51186,pericyte,4217.0,original,pericyte,pericyte
+3,52297,endothelial cell,2663.0,original,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,original,pericyte,pericyte
+3,54159,endothelial cell,3484.0,original,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,original,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,original,pericyte,pericyte
+3,57028,endothelial cell,3363.0,original,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,original,pericyte,pericyte
+3,58430,endothelial cell,3100.0,original,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,original,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,original,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,original,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,original,endothelial cell,endothelial cell
+3,234,perivascular cell,3547.0,2000,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,2000,endothelial cell,endothelial cell
+3,6538,endothelial cell,2987.0,2000,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,2000,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,2000,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,2000,pericyte,pericyte
+3,12995,endothelial cell,5706.0,2000,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,2000,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,2000,perivascular cell,perivascular cell
+3,43221,perivascular cell,2796.0,2000,perivascular cell,perivascular cell
+3,45305,perivascular cell,3688.0,2000,perivascular cell,perivascular cell
+3,45938,endothelial cell,3711.0,2000,endothelial cell,endothelial cell
+3,46457,endothelial cell,2546.0,2000,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,2000,pericyte,pericyte
+3,47598,endothelial cell,3747.0,2000,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,2000,perivascular cell,perivascular cell
+3,49139,pericyte,2594.0,2000,pericyte,pericyte
+3,50173,perivascular cell,6248.0,2000,perivascular cell,perivascular cell
+3,50423,pericyte,2518.0,2000,pericyte,pericyte
+3,50602,endothelial cell,3190.0,2000,endothelial cell,endothelial cell
+3,50899,endothelial cell,6766.0,2000,endothelial cell,microglial cell
+3,51186,pericyte,4217.0,2000,pericyte,pericyte
+3,52297,endothelial cell,2663.0,2000,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,2000,pericyte,pericyte
+3,54159,endothelial cell,3484.0,2000,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,2000,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,2000,pericyte,pericyte
+3,57028,endothelial cell,3363.0,2000,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,2000,pericyte,pericyte
+3,58430,endothelial cell,3100.0,2000,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,2000,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,2000,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,2000,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,2000,endothelial cell,endothelial cell
+3,234,perivascular cell,3547.0,1500,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,1500,endothelial cell,endothelial cell
+3,6538,endothelial cell,2987.0,1500,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,1500,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,1500,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,1500,pericyte,pericyte
+3,12995,endothelial cell,5706.0,1500,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,1500,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,1500,perivascular cell,perivascular cell
+3,43221,perivascular cell,2796.0,1500,perivascular cell,perivascular cell
+3,45305,perivascular cell,3688.0,1500,perivascular cell,perivascular cell
+3,45938,endothelial cell,3711.0,1500,endothelial cell,endothelial cell
+3,46457,endothelial cell,2546.0,1500,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,1500,pericyte,pericyte
+3,47598,endothelial cell,3747.0,1500,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,1500,perivascular cell,perivascular cell
+3,49139,pericyte,2594.0,1500,pericyte,pericyte
+3,50173,perivascular cell,6248.0,1500,perivascular cell,perivascular cell
+3,50423,pericyte,2518.0,1500,pericyte,pericyte
+3,50602,endothelial cell,3190.0,1500,endothelial cell,endothelial cell
+3,50899,endothelial cell,6766.0,1500,endothelial cell,endothelial cell
+3,51186,pericyte,4217.0,1500,pericyte,pericyte
+3,52297,endothelial cell,2663.0,1500,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,1500,pericyte,pericyte
+3,54159,endothelial cell,3484.0,1500,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,1500,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,1500,pericyte,pericyte
+3,57028,endothelial cell,3363.0,1500,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,1500,pericyte,pericyte
+3,58430,endothelial cell,3100.0,1500,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,1500,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,1500,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,1500,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,1500,endothelial cell,endothelial cell
+3,234,perivascular cell,3547.0,1000,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,1000,oligodendrocyte,oligodendrocyte
+3,6538,endothelial cell,2987.0,1000,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,1000,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,1000,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,1000,pericyte,pericyte
+3,12995,endothelial cell,5706.0,1000,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,1000,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,1000,perivascular cell,oligodendrocyte
+3,43221,perivascular cell,2796.0,1000,perivascular cell,perivascular cell
+3,45305,perivascular cell,3688.0,1000,perivascular cell,perivascular cell
+3,45938,endothelial cell,3711.0,1000,endothelial cell,endothelial cell
+3,46457,endothelial cell,2546.0,1000,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,1000,pericyte,pericyte
+3,47598,endothelial cell,3747.0,1000,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,1000,perivascular cell,perivascular cell
+3,49139,pericyte,2594.0,1000,pericyte,pericyte
+3,50173,perivascular cell,6248.0,1000,perivascular cell,perivascular cell
+3,50423,pericyte,2518.0,1000,pericyte,pericyte
+3,50602,endothelial cell,3190.0,1000,astrocyte,astrocyte
+3,50899,endothelial cell,6766.0,1000,microglial cell,microglial cell
+3,51186,pericyte,4217.0,1000,pericyte,pericyte
+3,52297,endothelial cell,2663.0,1000,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,1000,pericyte,perivascular cell
+3,54159,endothelial cell,3484.0,1000,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,1000,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,1000,pericyte,pericyte
+3,57028,endothelial cell,3363.0,1000,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,1000,pericyte,pericyte
+3,58430,endothelial cell,3100.0,1000,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,1000,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,1000,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,1000,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,1000,endothelial cell,endothelial cell
+3,234,perivascular cell,3547.0,800,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,800,endothelial cell,endothelial cell
+3,6538,endothelial cell,2987.0,800,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,800,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,800,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,800,pericyte,pericyte
+3,12995,endothelial cell,5706.0,800,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,800,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,800,perivascular cell,perivascular cell
+3,43221,perivascular cell,2796.0,800,perivascular cell,perivascular cell
+3,45305,perivascular cell,3688.0,800,perivascular cell,perivascular cell
+3,45938,endothelial cell,3711.0,800,endothelial cell,endothelial cell
+3,46457,endothelial cell,2546.0,800,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,800,pericyte,pericyte
+3,47598,endothelial cell,3747.0,800,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,800,perivascular cell,perivascular cell
+3,49139,pericyte,2594.0,800,pericyte,pericyte
+3,50173,perivascular cell,6248.0,800,perivascular cell,perivascular cell
+3,50423,pericyte,2518.0,800,pericyte,pericyte
+3,50602,endothelial cell,3190.0,800,oligodendrocyte,astrocyte
+3,50899,endothelial cell,6766.0,800,endothelial cell,microglial cell
+3,51186,pericyte,4217.0,800,pericyte,pericyte
+3,52297,endothelial cell,2663.0,800,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,800,pericyte,pericyte
+3,54159,endothelial cell,3484.0,800,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,800,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,800,pericyte,pericyte
+3,57028,endothelial cell,3363.0,800,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,800,oligodendrocyte,pericyte
+3,58430,endothelial cell,3100.0,800,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,800,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,800,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,800,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,800,endothelial cell,endothelial cell
+3,234,perivascular cell,3547.0,600,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,600,endothelial cell,endothelial cell
+3,6538,endothelial cell,2987.0,600,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,600,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,600,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,600,pericyte,pericyte
+3,12995,endothelial cell,5706.0,600,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,600,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,600,perivascular cell,perivascular cell
+3,43221,perivascular cell,2796.0,600,perivascular cell,oligodendrocyte
+3,45305,perivascular cell,3688.0,600,perivascular cell,perivascular cell
+3,45938,endothelial cell,3711.0,600,endothelial cell,endothelial cell
+3,46457,endothelial cell,2546.0,600,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,600,pericyte,pericyte
+3,47598,endothelial cell,3747.0,600,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,600,perivascular cell,perivascular cell
+3,49139,pericyte,2594.0,600,pericyte,perivascular cell
+3,50173,perivascular cell,6248.0,600,oligodendrocyte,oligodendrocyte
+3,50423,pericyte,2518.0,600,pericyte,pericyte
+3,50602,endothelial cell,3190.0,600,oligodendrocyte,oligodendrocyte
+3,50899,endothelial cell,6766.0,600,endothelial cell,microglial cell
+3,51186,pericyte,4217.0,600,pericyte,pericyte
+3,52297,endothelial cell,2663.0,600,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,600,pericyte,pericyte
+3,54159,endothelial cell,3484.0,600,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,600,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,600,pericyte,pericyte
+3,57028,endothelial cell,3363.0,600,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,600,oligodendrocyte,pericyte
+3,58430,endothelial cell,3100.0,600,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,600,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,600,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,600,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,600,endothelial cell,endothelial cell
+3,234,perivascular cell,3547.0,400,perivascular cell,perivascular cell
+3,6245,endothelial cell,6316.0,400,endothelial cell,endothelial cell
+3,6538,endothelial cell,2987.0,400,endothelial cell,endothelial cell
+3,6764,perivascular cell,2731.0,400,perivascular cell,perivascular cell
+3,6892,endothelial cell,3106.0,400,endothelial cell,endothelial cell
+3,10642,pericyte,2713.0,400,oligodendrocyte,perivascular cell
+3,12995,endothelial cell,5706.0,400,endothelial cell,endothelial cell
+3,43141,endothelial cell,2593.0,400,endothelial cell,endothelial cell
+3,43166,perivascular cell,3094.0,400,perivascular cell,perivascular cell
+3,43221,perivascular cell,2796.0,400,perivascular cell,perivascular cell
+3,45305,perivascular cell,3688.0,400,oligodendrocyte,oligodendrocyte
+3,45938,endothelial cell,3711.0,400,endothelial cell,oligodendrocyte
+3,46457,endothelial cell,2546.0,400,endothelial cell,endothelial cell
+3,46881,pericyte,2959.0,400,oligodendrocyte,pericyte
+3,47598,endothelial cell,3747.0,400,endothelial cell,endothelial cell
+3,47663,perivascular cell,3796.0,400,oligodendrocyte,oligodendrocyte
+3,49139,pericyte,2594.0,400,pericyte,perivascular cell
+3,50173,perivascular cell,6248.0,400,perivascular cell,oligodendrocyte
+3,50423,pericyte,2518.0,400,oligodendrocyte,oligodendrocyte
+3,50602,endothelial cell,3190.0,400,oligodendrocyte,oligodendrocyte
+3,50899,endothelial cell,6766.0,400,endothelial cell,endothelial cell
+3,51186,pericyte,4217.0,400,pericyte,pericyte
+3,52297,endothelial cell,2663.0,400,endothelial cell,endothelial cell
+3,53272,pericyte,3344.0,400,oligodendrocyte,oligodendrocyte precursor cell
+3,54159,endothelial cell,3484.0,400,endothelial cell,endothelial cell
+3,54181,endothelial cell,3894.0,400,endothelial cell,endothelial cell
+3,54537,pericyte,4317.0,400,pericyte,astrocyte
+3,57028,endothelial cell,3363.0,400,endothelial cell,endothelial cell
+3,58067,pericyte,2607.0,400,pericyte,astrocyte
+3,58430,endothelial cell,3100.0,400,endothelial cell,endothelial cell
+3,60895,endothelial cell,3993.0,400,endothelial cell,endothelial cell
+3,61111,endothelial cell,3340.0,400,endothelial cell,endothelial cell
+3,62434,perivascular cell,3827.0,400,perivascular cell,perivascular cell
+3,62643,endothelial cell,3114.0,400,endothelial cell,endothelial cell
+4,2207,perivascular cell,4166.0,original,perivascular cell,perivascular cell
+4,20438,perivascular cell,3690.0,original,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,original,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,original,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,original,perivascular cell,perivascular cell
+4,29801,endothelial cell,3479.0,original,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,original,perivascular cell,perivascular cell
+4,30795,perivascular cell,3445.0,original,perivascular cell,perivascular cell
+4,31924,perivascular cell,4562.0,original,perivascular cell,perivascular cell
+4,42153,perivascular cell,3107.0,original,perivascular cell,perivascular cell
+4,44220,endothelial cell,2660.0,original,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,original,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,original,pericyte,pericyte
+4,47559,pericyte,2773.0,original,pericyte,pericyte
+4,48898,pericyte,3923.0,original,pericyte,pericyte
+4,52704,endothelial cell,4553.0,original,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,original,pericyte,pericyte
+4,54027,perivascular cell,3400.0,original,perivascular cell,perivascular cell
+4,57206,pericyte,3078.0,original,pericyte,pericyte
+4,57285,pericyte,2896.0,original,pericyte,pericyte
+4,61370,pericyte,5196.0,original,pericyte,pericyte
+4,61811,pericyte,2757.0,original,pericyte,pericyte
+4,63880,perivascular cell,4219.0,original,perivascular cell,perivascular cell
+4,64428,pericyte,2541.0,original,pericyte,pericyte
+4,2207,perivascular cell,4166.0,2000,perivascular cell,perivascular cell
+4,20438,perivascular cell,3690.0,2000,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,2000,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,2000,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,2000,perivascular cell,perivascular cell
+4,29801,endothelial cell,3479.0,2000,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,2000,perivascular cell,perivascular cell
+4,30795,perivascular cell,3445.0,2000,perivascular cell,perivascular cell
+4,31924,perivascular cell,4562.0,2000,perivascular cell,perivascular cell
+4,42153,perivascular cell,3107.0,2000,perivascular cell,perivascular cell
+4,44220,endothelial cell,2660.0,2000,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,2000,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,2000,pericyte,pericyte
+4,47559,pericyte,2773.0,2000,pericyte,pericyte
+4,48898,pericyte,3923.0,2000,pericyte,pericyte
+4,52704,endothelial cell,4553.0,2000,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,2000,pericyte,pericyte
+4,54027,perivascular cell,3400.0,2000,perivascular cell,perivascular cell
+4,57206,pericyte,3078.0,2000,pericyte,pericyte
+4,57285,pericyte,2896.0,2000,pericyte,pericyte
+4,61370,pericyte,5196.0,2000,pericyte,pericyte
+4,61811,pericyte,2757.0,2000,pericyte,oligodendrocyte
+4,63880,perivascular cell,4219.0,2000,perivascular cell,perivascular cell
+4,64428,pericyte,2541.0,2000,pericyte,pericyte
+4,2207,perivascular cell,4166.0,1500,perivascular cell,perivascular cell
+4,20438,perivascular cell,3690.0,1500,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,1500,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,1500,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,1500,perivascular cell,perivascular cell
+4,29801,endothelial cell,3479.0,1500,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,1500,perivascular cell,perivascular cell
+4,30795,perivascular cell,3445.0,1500,perivascular cell,perivascular cell
+4,31924,perivascular cell,4562.0,1500,perivascular cell,perivascular cell
+4,42153,perivascular cell,3107.0,1500,perivascular cell,perivascular cell
+4,44220,endothelial cell,2660.0,1500,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,1500,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,1500,pericyte,pericyte
+4,47559,pericyte,2773.0,1500,pericyte,pericyte
+4,48898,pericyte,3923.0,1500,pericyte,pericyte
+4,52704,endothelial cell,4553.0,1500,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,1500,pericyte,pericyte
+4,54027,perivascular cell,3400.0,1500,perivascular cell,perivascular cell
+4,57206,pericyte,3078.0,1500,pericyte,pericyte
+4,57285,pericyte,2896.0,1500,pericyte,pericyte
+4,61370,pericyte,5196.0,1500,pericyte,pericyte
+4,61811,pericyte,2757.0,1500,pericyte,pericyte
+4,63880,perivascular cell,4219.0,1500,perivascular cell,perivascular cell
+4,64428,pericyte,2541.0,1500,pericyte,pericyte
+4,2207,perivascular cell,4166.0,1000,perivascular cell,perivascular cell
+4,20438,perivascular cell,3690.0,1000,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,1000,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,1000,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,1000,perivascular cell,perivascular cell
+4,29801,endothelial cell,3479.0,1000,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,1000,perivascular cell,perivascular cell
+4,30795,perivascular cell,3445.0,1000,perivascular cell,perivascular cell
+4,31924,perivascular cell,4562.0,1000,perivascular cell,perivascular cell
+4,42153,perivascular cell,3107.0,1000,perivascular cell,perivascular cell
+4,44220,endothelial cell,2660.0,1000,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,1000,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,1000,pericyte,pericyte
+4,47559,pericyte,2773.0,1000,pericyte,pericyte
+4,48898,pericyte,3923.0,1000,pericyte,pericyte
+4,52704,endothelial cell,4553.0,1000,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,1000,oligodendrocyte,pericyte
+4,54027,perivascular cell,3400.0,1000,perivascular cell,perivascular cell
+4,57206,pericyte,3078.0,1000,pericyte,pericyte
+4,57285,pericyte,2896.0,1000,pericyte,pericyte
+4,61370,pericyte,5196.0,1000,pericyte,pericyte
+4,61811,pericyte,2757.0,1000,oligodendrocyte,astrocyte
+4,63880,perivascular cell,4219.0,1000,perivascular cell,perivascular cell
+4,64428,pericyte,2541.0,1000,pericyte,pericyte
+4,2207,perivascular cell,4166.0,800,perivascular cell,pericyte
+4,20438,perivascular cell,3690.0,800,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,800,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,800,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,800,perivascular cell,perivascular cell
+4,29801,endothelial cell,3479.0,800,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,800,perivascular cell,perivascular cell
+4,30795,perivascular cell,3445.0,800,perivascular cell,perivascular cell
+4,31924,perivascular cell,4562.0,800,perivascular cell,perivascular cell
+4,42153,perivascular cell,3107.0,800,perivascular cell,perivascular cell
+4,44220,endothelial cell,2660.0,800,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,800,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,800,pericyte,pericyte
+4,47559,pericyte,2773.0,800,pericyte,pericyte
+4,48898,pericyte,3923.0,800,oligodendrocyte,pericyte
+4,52704,endothelial cell,4553.0,800,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,800,oligodendrocyte,pericyte
+4,54027,perivascular cell,3400.0,800,oligodendrocyte,perivascular cell
+4,57206,pericyte,3078.0,800,pericyte,pericyte
+4,57285,pericyte,2896.0,800,oligodendrocyte,pericyte
+4,61370,pericyte,5196.0,800,pericyte,pericyte
+4,61811,pericyte,2757.0,800,oligodendrocyte precursor cell,oligodendrocyte
+4,63880,perivascular cell,4219.0,800,oligodendrocyte,perivascular cell
+4,64428,pericyte,2541.0,800,oligodendrocyte,pericyte
+4,2207,perivascular cell,4166.0,600,perivascular cell,perivascular cell
+4,20438,perivascular cell,3690.0,600,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,600,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,600,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,600,perivascular cell,perivascular cell
+4,29801,endothelial cell,3479.0,600,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,600,perivascular cell,pericyte
+4,30795,perivascular cell,3445.0,600,perivascular cell,perivascular cell
+4,31924,perivascular cell,4562.0,600,perivascular cell,perivascular cell
+4,42153,perivascular cell,3107.0,600,oligodendrocyte precursor cell,perivascular cell
+4,44220,endothelial cell,2660.0,600,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,600,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,600,pericyte,pericyte
+4,47559,pericyte,2773.0,600,pericyte,pericyte
+4,48898,pericyte,3923.0,600,pericyte,pericyte
+4,52704,endothelial cell,4553.0,600,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,600,pericyte,pericyte
+4,54027,perivascular cell,3400.0,600,perivascular cell,perivascular cell
+4,57206,pericyte,3078.0,600,pericyte,pericyte
+4,57285,pericyte,2896.0,600,oligodendrocyte,pericyte
+4,61370,pericyte,5196.0,600,pericyte,pericyte
+4,61811,pericyte,2757.0,600,oligodendrocyte,pericyte
+4,63880,perivascular cell,4219.0,600,perivascular cell,perivascular cell
+4,64428,pericyte,2541.0,600,oligodendrocyte,oligodendrocyte
+4,2207,perivascular cell,4166.0,400,perivascular cell,perivascular cell
+4,20438,perivascular cell,3690.0,400,perivascular cell,perivascular cell
+4,23977,endothelial cell,3601.0,400,endothelial cell,endothelial cell
+4,24111,endothelial cell,2944.0,400,endothelial cell,endothelial cell
+4,24322,perivascular cell,5331.0,400,oligodendrocyte,perivascular cell
+4,29801,endothelial cell,3479.0,400,endothelial cell,endothelial cell
+4,30385,perivascular cell,5412.0,400,oligodendrocyte precursor cell,perivascular cell
+4,30795,perivascular cell,3445.0,400,oligodendrocyte,perivascular cell
+4,31924,perivascular cell,4562.0,400,oligodendrocyte precursor cell,oligodendrocyte
+4,42153,perivascular cell,3107.0,400,perivascular cell,perivascular cell
+4,44220,endothelial cell,2660.0,400,endothelial cell,endothelial cell
+4,44751,endothelial cell,3428.0,400,endothelial cell,endothelial cell
+4,46599,pericyte,3598.0,400,pericyte,pericyte
+4,47559,pericyte,2773.0,400,pericyte,oligodendrocyte
+4,48898,pericyte,3923.0,400,oligodendrocyte,oligodendrocyte
+4,52704,endothelial cell,4553.0,400,endothelial cell,endothelial cell
+4,53990,pericyte,2551.0,400,oligodendrocyte,pericyte
+4,54027,perivascular cell,3400.0,400,perivascular cell,perivascular cell
+4,57206,pericyte,3078.0,400,pericyte,oligodendrocyte
+4,57285,pericyte,2896.0,400,pericyte,pericyte
+4,61370,pericyte,5196.0,400,pericyte,pericyte
+4,61811,pericyte,2757.0,400,oligodendrocyte precursor cell,pericyte
+4,63880,perivascular cell,4219.0,400,perivascular cell,perivascular cell
+4,64428,pericyte,2541.0,400,oligodendrocyte,oligodendrocyte
+5,21179,perivascular cell,3952.0,original,perivascular cell,perivascular cell
+5,22916,perivascular cell,3948.0,original,perivascular cell,perivascular cell
+5,24352,endothelial cell,2949.0,original,endothelial cell,endothelial cell
+5,24654,endothelial cell,2803.0,original,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,original,pericyte,pericyte
+5,27820,perivascular cell,3843.0,original,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,original,perivascular cell,perivascular cell
+5,28878,pericyte,5526.0,original,pericyte,pericyte
+5,28994,perivascular cell,5483.0,original,perivascular cell,perivascular cell
+5,30465,perivascular cell,4796.0,original,perivascular cell,perivascular cell
+5,30804,endothelial cell,3068.0,original,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,original,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,original,pericyte,pericyte
+5,32952,perivascular cell,3501.0,original,perivascular cell,perivascular cell
+5,34257,pericyte,2603.0,original,pericyte,pericyte
+5,42248,perivascular cell,3309.0,original,perivascular cell,perivascular cell
+5,54296,pericyte,2539.0,original,pericyte,pericyte
+5,63442,endothelial cell,2614.0,original,endothelial cell,endothelial cell
+5,21179,perivascular cell,3952.0,2000,perivascular cell,perivascular cell
+5,22916,perivascular cell,3948.0,2000,perivascular cell,perivascular cell
+5,24352,endothelial cell,2949.0,2000,endothelial cell,endothelial cell
+5,24654,endothelial cell,2803.0,2000,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,2000,pericyte,pericyte
+5,27820,perivascular cell,3843.0,2000,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,2000,perivascular cell,perivascular cell
+5,28878,pericyte,5526.0,2000,pericyte,pericyte
+5,28994,perivascular cell,5483.0,2000,perivascular cell,perivascular cell
+5,30465,perivascular cell,4796.0,2000,perivascular cell,perivascular cell
+5,30804,endothelial cell,3068.0,2000,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,2000,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,2000,pericyte,pericyte
+5,32952,perivascular cell,3501.0,2000,perivascular cell,perivascular cell
+5,34257,pericyte,2603.0,2000,pericyte,pericyte
+5,42248,perivascular cell,3309.0,2000,perivascular cell,perivascular cell
+5,54296,pericyte,2539.0,2000,pericyte,pericyte
+5,63442,endothelial cell,2614.0,2000,endothelial cell,endothelial cell
+5,21179,perivascular cell,3952.0,1500,perivascular cell,perivascular cell
+5,22916,perivascular cell,3948.0,1500,perivascular cell,perivascular cell
+5,24352,endothelial cell,2949.0,1500,endothelial cell,endothelial cell
+5,24654,endothelial cell,2803.0,1500,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,1500,pericyte,pericyte
+5,27820,perivascular cell,3843.0,1500,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,1500,perivascular cell,perivascular cell
+5,28878,pericyte,5526.0,1500,pericyte,pericyte
+5,28994,perivascular cell,5483.0,1500,perivascular cell,perivascular cell
+5,30465,perivascular cell,4796.0,1500,perivascular cell,perivascular cell
+5,30804,endothelial cell,3068.0,1500,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,1500,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,1500,pericyte,pericyte
+5,32952,perivascular cell,3501.0,1500,perivascular cell,perivascular cell
+5,34257,pericyte,2603.0,1500,pericyte,pericyte
+5,42248,perivascular cell,3309.0,1500,perivascular cell,perivascular cell
+5,54296,pericyte,2539.0,1500,pericyte,pericyte
+5,63442,endothelial cell,2614.0,1500,endothelial cell,endothelial cell
+5,21179,perivascular cell,3952.0,1000,perivascular cell,perivascular cell
+5,22916,perivascular cell,3948.0,1000,oligodendrocyte precursor cell,perivascular cell
+5,24352,endothelial cell,2949.0,1000,endothelial cell,endothelial cell
+5,24654,endothelial cell,2803.0,1000,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,1000,pericyte,pericyte
+5,27820,perivascular cell,3843.0,1000,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,1000,perivascular cell,perivascular cell
+5,28878,pericyte,5526.0,1000,pericyte,pericyte
+5,28994,perivascular cell,5483.0,1000,perivascular cell,perivascular cell
+5,30465,perivascular cell,4796.0,1000,perivascular cell,perivascular cell
+5,30804,endothelial cell,3068.0,1000,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,1000,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,1000,pericyte,pericyte
+5,32952,perivascular cell,3501.0,1000,perivascular cell,perivascular cell
+5,34257,pericyte,2603.0,1000,pericyte,pericyte
+5,42248,perivascular cell,3309.0,1000,perivascular cell,perivascular cell
+5,54296,pericyte,2539.0,1000,astrocyte,pericyte
+5,63442,endothelial cell,2614.0,1000,endothelial cell,endothelial cell
+5,21179,perivascular cell,3952.0,800,perivascular cell,perivascular cell
+5,22916,perivascular cell,3948.0,800,oligodendrocyte,perivascular cell
+5,24352,endothelial cell,2949.0,800,endothelial cell,endothelial cell
+5,24654,endothelial cell,2803.0,800,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,800,pericyte,pericyte
+5,27820,perivascular cell,3843.0,800,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,800,perivascular cell,perivascular cell
+5,28878,pericyte,5526.0,800,pericyte,pericyte
+5,28994,perivascular cell,5483.0,800,pericyte,perivascular cell
+5,30465,perivascular cell,4796.0,800,perivascular cell,perivascular cell
+5,30804,endothelial cell,3068.0,800,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,800,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,800,oligodendrocyte,pericyte
+5,32952,perivascular cell,3501.0,800,perivascular cell,perivascular cell
+5,34257,pericyte,2603.0,800,pericyte,pericyte
+5,42248,perivascular cell,3309.0,800,perivascular cell,perivascular cell
+5,54296,pericyte,2539.0,800,pericyte,pericyte
+5,63442,endothelial cell,2614.0,800,endothelial cell,endothelial cell
+5,21179,perivascular cell,3952.0,600,perivascular cell,perivascular cell
+5,22916,perivascular cell,3948.0,600,perivascular cell,perivascular cell
+5,24352,endothelial cell,2949.0,600,endothelial cell,endothelial cell
+5,24654,endothelial cell,2803.0,600,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,600,pericyte,pericyte
+5,27820,perivascular cell,3843.0,600,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,600,perivascular cell,perivascular cell
+5,28878,pericyte,5526.0,600,perivascular cell,pericyte
+5,28994,perivascular cell,5483.0,600,perivascular cell,perivascular cell
+5,30465,perivascular cell,4796.0,600,perivascular cell,perivascular cell
+5,30804,endothelial cell,3068.0,600,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,600,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,600,pericyte,pericyte
+5,32952,perivascular cell,3501.0,600,oligodendrocyte,oligodendrocyte
+5,34257,pericyte,2603.0,600,pericyte,pericyte
+5,42248,perivascular cell,3309.0,600,perivascular cell,oligodendrocyte
+5,54296,pericyte,2539.0,600,oligodendrocyte,pericyte
+5,63442,endothelial cell,2614.0,600,endothelial cell,endothelial cell
+5,21179,perivascular cell,3952.0,400,perivascular cell,oligodendrocyte
+5,22916,perivascular cell,3948.0,400,oligodendrocyte,perivascular cell
+5,24352,endothelial cell,2949.0,400,oligodendrocyte,endothelial cell
+5,24654,endothelial cell,2803.0,400,endothelial cell,endothelial cell
+5,26358,pericyte,3267.0,400,pericyte,pericyte
+5,27820,perivascular cell,3843.0,400,perivascular cell,perivascular cell
+5,28606,perivascular cell,6976.0,400,oligodendrocyte,perivascular cell
+5,28878,pericyte,5526.0,400,pericyte,pericyte
+5,28994,perivascular cell,5483.0,400,oligodendrocyte,perivascular cell
+5,30465,perivascular cell,4796.0,400,oligodendrocyte,oligodendrocyte
+5,30804,endothelial cell,3068.0,400,endothelial cell,endothelial cell
+5,32407,endothelial cell,4763.0,400,endothelial cell,endothelial cell
+5,32781,pericyte,3788.0,400,oligodendrocyte,oligodendrocyte
+5,32952,perivascular cell,3501.0,400,oligodendrocyte,perivascular cell
+5,34257,pericyte,2603.0,400,oligodendrocyte,pericyte
+5,42248,perivascular cell,3309.0,400,oligodendrocyte precursor cell,perivascular cell
+5,54296,pericyte,2539.0,400,oligodendrocyte,oligodendrocyte
+5,63442,endothelial cell,2614.0,400,oligodendrocyte,endothelial cell
